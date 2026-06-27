@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Yalla Appliance Repair Service offers expert Washing Machine Repair Service, Fridge Repair, Dishwasher Repair, Dryer Repair and more in Dubai. Fast, reliable, and affordable."/>
+<title>Washing Machine Repair Service Dubai | Yalla Appliance Repair Service</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',Arial,sans-serif;color:#222;background:#fff;line-height:1.7}
+  a{color:#0066cc;text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  .topbar{background:#003580;color:#fff;text-align:center;padding:10px 20px;font-size:14px;display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+  .topbar a{color:#ffd700;font-weight:600}
+
+  .hero{position:relative;min-height:420px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+  .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+  .hero-overlay{position:absolute;inset:0;background:rgba(0,30,80,.65);z-index:1}
+  .hero-content{position:relative;z-index:2;color:#fff;padding:40px 20px;max-width:780px}
+  .hero-content img.logo{width:200px;margin-bottom:18px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+  .hero-content h1{font-size:clamp(1.5rem,4vw,2.6rem);font-weight:800;margin-bottom:12px;line-height:1.2}
+  .hero-content p{font-size:1.05rem;margin-bottom:24px;opacity:.92}
+  .btn{display:inline-block;background:#ffd700;color:#003580;font-weight:700;padding:13px 30px;border-radius:6px;font-size:1rem;margin:6px;transition:background .2s}
+  .btn:hover{background:#ffcc00;text-decoration:none}
+  .btn.outline{background:transparent;border:2px solid #fff;color:#fff}
+  .btn.outline:hover{background:#fff;color:#003580}
+
+  section{padding:60px 20px}
+  .container{max-width:960px;margin:0 auto}
+  h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#003580;margin-bottom:10px}
+  .section-sub{color:#555;margin-bottom:36px;font-size:1rem}
+  .divider{width:60px;height:4px;background:#ffd700;border-radius:2px;margin:10px 0 30px}
+
+  .about-wrap{display:flex;flex-wrap:wrap;gap:30px;align-items:center}
+  .about-wrap img{width:100%;max-width:420px;border-radius:10px;box-shadow:0 4px 20px rgba(0,0,0,.12)}
+  .about-text{flex:1;min-width:260px}
+  .about-text p{margin-bottom:14px;color:#444}
+
+  .bg-light{background:#f4f8ff}
+  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+  .service-card{background:#fff;border-radius:10px;padding:26px 22px;box-shadow:0 2px 12px rgba(0,0,0,.08);border-top:4px solid #003580;transition:transform .2s}
+  .service-card:hover{transform:translateY(-4px)}
+  .service-card h3{color:#003580;font-size:1.08rem;margin-bottom:10px}
+  .service-card p{color:#555;font-size:.95rem}
+  .service-icon{font-size:2rem;margin-bottom:12px}
+
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+  .why-card{background:#003580;color:#fff;border-radius:10px;padding:26px 22px;text-align:center}
+  .why-card .icon{font-size:2.2rem;margin-bottom:12px}
+  .why-card h3{font-size:1rem;font-weight:700;margin-bottom:8px;color:#ffd700}
+  .why-card p{font-size:.9rem;opacity:.9}
+
+  .faq-item{border-bottom:1px solid #e0e7f0;padding:18px 0}
+  .faq-item summary{font-weight:700;color:#003580;cursor:pointer;font-size:1rem;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  .faq-item summary::after{content:"＋";font-size:1.3rem;color:#ffd700}
+  details[open] summary::after{content:"－"}
+  .faq-item p{margin-top:12px;color:#555;font-size:.97rem}
+
+  .keywords{background:#003580;padding:22px 20px;text-align:center}
+  .keywords a{display:inline-block;color:#ffd700;margin:5px 8px;font-size:.9rem;font-weight:600}
+  .keywords a:hover{color:#fff}
+
+  .contact-wrap{display:flex;flex-wrap:wrap;gap:36px}
+  .contact-info{flex:1;min-width:240px}
+  .contact-info h3{color:#003580;font-size:1.1rem;margin-bottom:16px;font-weight:700}
+  .contact-row{display:flex;align-items:flex-start;gap:12px;margin-bottom:18px}
+  .contact-row .icon{font-size:1.4rem;margin-top:2px}
+  .contact-row p{color:#444;font-size:.97rem}
+  .contact-row a{color:#003580;font-weight:600}
+  .map-wrap{flex:1.4;min-width:280px;border-radius:10px;overflow:hidden;box-shadow:0 2px 14px rgba(0,0,0,.1)}
+  .map-wrap iframe{display:block;width:100%;height:350px;border:0}
+
+  footer{background:#001f4d;color:#aac4ff;text-align:center;padding:22px 20px;font-size:.88rem}
+  footer a{color:#ffd700}
+
+  @media(max-width:600px){
+    .hero-content h1{font-size:1.4rem}
+    .about-wrap img{max-width:100%}
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span>📞 <a href="tel:+971554206548">+971 55 420 6548</a></span>
+  <span>🌐 <a href="https://yallaappliancerepairservice.com/" target="_blank">yallaappliancerepairservice.com</a></span>
+  <span>📍 Arjan, Al Barsha South, Dubai</span>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <img class="bg" src="https://yallaappliancerepairservice.com/wp-content/uploads/2025/07/g5a70b86b776b60a73224a41507e3c419840bb85a97b83e9d2756b1c775bb14f04bb28d856d0c4ae2e2020be5af5d406db09ba1afa8a8b43e3262eb6ac3d03461_1280-1.jpg" alt="Washing Machine Repair Service Dubai"/>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <img class="logo" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwExfdJeB4PVflQeGKrtNOJYQuvtC6qry8dFXAmas7xZeHZkip9t1AWgDwzhhhBA_z8KBRZb7vb_inKaf7weblKPhbwde6nV3xYRNp4VSin51a9dOM_eBbP1u5KQZpbz17q61vTLhpvIeqKK_VAedQK7777zrVhcWjxbZD1Fb9bZv0BWfmYOZvIHnEnIs/w219-h114/Yalla%20Appliance%20Repair%20Service.jpg" alt="Yalla Appliance Repair Service Logo"/>
+    <h1>Trusted <a href="https://yallaappliancerepairservice.com/" target="_blank" style="color:#ffd700">Washing Machine Repair Service</a> in Dubai</h1>
+    <p>Fast, affordable, and expert appliance repairs at your doorstep — washing machines, fridges, dishwashers, dryers &amp; more across Dubai.</p>
+    <a href="tel:+971554206548" class="btn">📞 Call Now</a>
+    <a href="https://yallaappliancerepairservice.com/" target="_blank" class="btn outline">Visit Website</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section>
+  <div class="container">
+    <div class="about-wrap">
+      <img src="https://yallaappliancerepairservice.com/wp-content/uploads/2025/07/g5a70b86b776b60a73224a41507e3c419840bb85a97b83e9d2756b1c775bb14f04bb28d856d0c4ae2e2020be5af5d406db09ba1afa8a8b43e3262eb6ac3d03461_1280-1.jpg" alt="Yalla Appliance Repair Team Dubai"/>
+      <div class="about-text">
+        <h2>About Yalla Appliance Repair Service</h2>
+        <div class="divider"></div>
+        <p>At <strong>Yalla Appliance Repair Service</strong>, we are Dubai's go-to experts for fast and reliable home appliance repairs. Based in Arjan, Al Barsha South, we proudly serve customers all over Dubai — including Jumeirah Golf Estates, JVC, Al Barsha, and beyond. If you need a trusted <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair Service</a>, you have come to the right place.</p>
+        <p>Our certified technicians specialize in <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair In Dubai</a> and handle all major brands and models, diagnosing problems quickly and providing lasting solutions at competitive prices. We fix everything from drum faults and leaks to error codes and motor issues.</p>
+        <p>Whether you need <a href="https://yallaappliancerepairservice.com/" target="_blank">Fridge Repair Near Me</a> or your dishwasher is acting up — Yalla is here to fix it fast. We offer same-day service and flexible appointment slots so your daily routine is never disrupted for long.</p>
+        <a href="tel:+971554206548" class="btn">Book a Repair Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="bg-light">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="divider"></div>
+    <p class="section-sub">We repair all major home appliances across Dubai with speed, expertise, and guaranteed workmanship.</p>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🫧</div>
+        <h3>Washing Machine Repair Service</h3>
+        <p>Our core specialty. From drum issues and leaks to error codes and control panel faults, our technicians handle all problems. When you need a reliable <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair Service</a> in Dubai, Yalla delivers fast and affordable results every time.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🏘️</div>
+        <h3>Washing Machine Repair In Jumeirah Golf Estates</h3>
+        <p>We provide dedicated service to residents in this community. Our expert <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair In Jumeirah Golf Estates</a> ensures quick response times and professional on-site repairs for all brands and models.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🔧</div>
+        <h3>Washing Machine Repair In Dubai</h3>
+        <p>No matter where you are in the city, our team reaches you fast. Our <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair In Dubai</a> covers JVC, Al Barsha, Downtown, Jumeirah, Deira, and all surrounding areas with same-day availability.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🧊</div>
+        <h3>Fridge Repair Near Me</h3>
+        <p>Is your refrigerator not cooling, making noise, or leaking? Simply search <a href="https://yallaappliancerepairservice.com/" target="_blank">Fridge Repair Near Me</a> and call Yalla. We dispatch trained technicians quickly to keep your food safe and fresh across Dubai.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🍽️</div>
+        <h3>Dishwasher Repair Near Me</h3>
+        <p>Dishwasher not draining, not cleaning, or showing fault codes? When you need <a href="https://yallaappliancerepairservice.com/" target="_blank">Dishwasher Repair Near Me</a>, our technicians arrive equipped with genuine spare parts to fix it on the spot for all leading brands.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">👕</div>
+        <h3>Washer Repair Near Me</h3>
+        <p>From top-load to front-load washers, we fix them all. Don't let laundry pile up — search <a href="https://yallaappliancerepairservice.com/" target="_blank">Washer Repair Near Me</a> and let Yalla handle the rest with a quick, professional repair right at your home.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🌀</div>
+        <h3>Dryer Repair Service</h3>
+        <p>Whether your dryer isn't heating, stops mid-cycle, or takes too long, our expert <a href="https://yallaappliancerepairservice.com/" target="_blank">Dryer Repair Service</a> gets your laundry routine back on track fast. We cover all types and brands across Dubai.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section>
+  <div class="container">
+    <h2>Why Choose Yalla Appliance Repair Service?</h2>
+    <div class="divider"></div>
+    <p class="section-sub">We're not just another repair company — we're your trusted partner for all home appliance needs in Dubai.</p>
+    <div class="why-grid">
+
+      <div class="why-card">
+        <div class="icon">⚡</div>
+        <h3>Same-Day Service</h3>
+        <p>We understand your urgency. Whether you need a <a href="https://yallaappliancerepairservice.com/" target="_blank" style="color:#ffd700">Washing Machine Repair Service</a> or a fridge fix, we offer same-day slots so your appliances are back up and running as fast as possible.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">🏅</div>
+        <h3>Certified Technicians</h3>
+        <p>Our specialists are trained and experienced in everything from <a href="https://yallaappliancerepairservice.com/" target="_blank" style="color:#ffd700">Washing Machine Repair In Dubai</a> to dryer faults — ensuring quality repairs the first time, every time.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">💰</div>
+        <h3>Transparent Pricing</h3>
+        <p>No hidden fees. Whether it's a <a href="https://yallaappliancerepairservice.com/" target="_blank" style="color:#ffd700">Dishwasher Repair Near Me</a> or a complex fridge fault, we provide upfront quotes before starting any work — no surprises on your bill.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">🔩</div>
+        <h3>Genuine Spare Parts</h3>
+        <p>For every <a href="https://yallaappliancerepairservice.com/" target="_blank" style="color:#ffd700">Washer Repair Near Me</a> or dryer job, we use only original or high-quality compatible parts, ensuring your appliance runs reliably long after our visit.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">📍</div>
+        <h3>Dubai-Wide Coverage</h3>
+        <p>From <a href="https://yallaappliancerepairservice.com/" target="_blank" style="color:#ffd700">Washing Machine Repair In Jumeirah Golf Estates</a> to Al Barsha and Downtown — we cover every corner of Dubai, bringing expert repair service directly to your door.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">✅</div>
+        <h3>Workmanship Guarantee</h3>
+        <p>Every <a href="https://yallaappliancerepairservice.com/" target="_blank" style="color:#ffd700">Dryer Repair Service</a> and appliance job comes with a service guarantee. If the same issue recurs, we come back and fix it — because your satisfaction is our commitment.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-light">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+    <div class="divider"></div>
+
+    <details class="faq-item">
+      <summary>What does a washing machine repair service include?</summary>
+      <p>A professional <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair Service</a> covers diagnosing and fixing all types of faults — drum not spinning, machine not draining or filling, unusual noises, error codes, leaks, door latch issues, and control panel problems. At Yalla Appliance Repair Service, our technicians handle all brands and models using genuine parts to restore your machine to full working order.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Do you offer washing machine repair in Jumeirah Golf Estates?</summary>
+      <p>Yes! Yalla Appliance Repair Service provides <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair In Jumeirah Golf Estates</a> and the surrounding communities. Our technicians are familiar with the area and can reach you quickly for a prompt, professional repair at your home with no extra travel charges.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>How do I find a reliable fridge repair near me in Dubai?</summary>
+      <p>When searching for <a href="https://yallaappliancerepairservice.com/" target="_blank">Fridge Repair Near Me</a>, look for certified technicians, transparent pricing, and strong customer reviews. Yalla ticks all these boxes — we serve customers across Dubai, offer same-day appointments, and provide upfront quotes with no hidden charges. Simply call +971 55 420 6548 to book.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can you handle dishwasher and washer repair near me on the same day?</summary>
+      <p>Absolutely. Whether you need <a href="https://yallaappliancerepairservice.com/" target="_blank">Dishwasher Repair Near Me</a> or a <a href="https://yallaappliancerepairservice.com/" target="_blank">Washer Repair Near Me</a>, Yalla Appliance Repair Service offers same-day and next-day slots across Dubai. Our vans are stocked with common spare parts so most repairs are completed in a single visit.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>What brands do you cover for dryer repair service?</summary>
+      <p>Our <a href="https://yallaappliancerepairservice.com/" target="_blank">Dryer Repair Service</a> covers all major brands available in the UAE, including Samsung, LG, Bosch, Siemens, Whirlpool, Electrolux, Miele, Hitachi, Panasonic, Haier, and Midea. If it's broken, Yalla can fix it — fast and affordably.</p>
+    </details>
+
+  </div>
+</section>
+
+<!-- KEYWORDS -->
+<div class="keywords">
+  <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair Service</a>
+  <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair In Jumeirah Golf Estates</a>
+  <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair In Dubai</a>
+  <a href="https://yallaappliancerepairservice.com/" target="_blank">Fridge Repair Near Me</a>
+  <a href="https://yallaappliancerepairservice.com/" target="_blank">Dishwasher Repair Near Me</a>
+  <a href="https://yallaappliancerepairservice.com/" target="_blank">Washer Repair Near Me</a>
+  <a href="https://yallaappliancerepairservice.com/" target="_blank">Dryer Repair Service</a>
+</div>
+
+<!-- CONTACT -->
+<section>
+  <div class="container">
+    <h2>Contact Information</h2>
+    <div class="divider"></div>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h3>Yalla Appliance Repair Service</h3>
+
+        <div class="contact-row">
+          <span class="icon">📍</span>
+          <p>Diamond Business Centre Block 2, 367X+99J, Umm Suqeim Street, Arjan, Al Barsha South, Dubai</p>
+        </div>
+
+        <div class="contact-row">
+          <span class="icon">📞</span>
+          <p><a href="tel:+971554206548">+971 55 420 6548</a></p>
+        </div>
+
+        <div class="contact-row">
+          <span class="icon">🌐</span>
+          <p><a href="https://yallaappliancerepairservice.com/" target="_blank">yallaappliancerepairservice.com</a></p>
+        </div>
+
+        <div class="contact-row">
+          <span class="icon">🗺️</span>
+          <p><a href="https://www.google.com/maps?cid=16196582145872369213" target="_blank">View on Google Maps</a></p>
+        </div>
+
+        <div style="margin-top:20px">
+          <strong style="color:#003580;display:block;margin-bottom:10px">Our Services</strong>
+          <a href="https://yallaappliancerepairservice.com/" target="_blank" style="display:inline-block;margin:4px 6px 4px 0;color:#003580;font-size:.9rem;font-weight:600">Washing Machine Repair Service</a>
+          <a href="https://yallaappliancerepairservice.com/" target="_blank" style="display:inline-block;margin:4px 6px 4px 0;color:#003580;font-size:.9rem;font-weight:600">Washing Machine Repair In Jumeirah Golf Estates</a>
+          <a href="https://yallaappliancerepairservice.com/" target="_blank" style="display:inline-block;margin:4px 6px 4px 0;color:#003580;font-size:.9rem;font-weight:600">Washing Machine Repair In Dubai</a>
+          <a href="https://yallaappliancerepairservice.com/" target="_blank" style="display:inline-block;margin:4px 6px 4px 0;color:#003580;font-size:.9rem;font-weight:600">Fridge Repair Near Me</a>
+          <a href="https://yallaappliancerepairservice.com/" target="_blank" style="display:inline-block;margin:4px 6px 4px 0;color:#003580;font-size:.9rem;font-weight:600">Dishwasher Repair Near Me</a>
+          <a href="https://yallaappliancerepairservice.com/" target="_blank" style="display:inline-block;margin:4px 6px 4px 0;color:#003580;font-size:.9rem;font-weight:600">Washer Repair Near Me</a>
+          <a href="https://yallaappliancerepairservice.com/" target="_blank" style="display:inline-block;margin:4px 6px 4px 0;color:#003580;font-size:.9rem;font-weight:600">Dryer Repair Service</a>
+        </div>
+      </div>
+
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3613.9624532562066!2d55.2417677!3d25.0692617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f6f76ae19a4e7%3A0xe0c5d1a60428163d!2sYalla%20Appliance%20Repair%20Service!5e0!3m2!1sen!2s!4v1782545241385!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 <strong>Yalla Appliance Repair Service</strong> — <a href="https://yallaappliancerepairservice.com/" target="_blank">Washing Machine Repair Service</a> Dubai &amp; Surrounding Areas</p>
+  <p style="margin-top:6px"><a href="https://yallaappliancerepairservice.com/" target="_blank">yallaappliancerepairservice.com</a> | <a href="tel:+971554206548">+971 55 420 6548</a></p>
+</footer>
+
+</body>
+</html>
